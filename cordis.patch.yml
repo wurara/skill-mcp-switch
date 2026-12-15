@@ -1,0 +1,4 @@
+# skill-mcp-switch bundle patch
+- insert:
+    - id: skill-mcp-switch
+      name: skill-mcp-switch
