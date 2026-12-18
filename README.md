@@ -16,6 +16,7 @@ DSH 插件：在右侧栏增加 **Skills & MCP** 页签，按会话开关 Skill 
 ## 说明
 
 - 子会话通过 `parentSession` 继承父会话的关闭项；超过 90 天的旧会话覆盖会自动清理。
+- PTC 预设下 MCP 工具是 `run_code` 的 SDK bindings，不在 `tools.getAll(agent)` 的直接入口里；注入状态改从 agent 的工具注册视图判断，原生与 PTC 预设均适用。
 - 开关改动在下一次模型步生效，切换带 350ms 防抖；不做跨窗口实时同步。
 - 只写自己的 `~/.dsh/skill-mcp-switch/` 状态与缓存文件，MCP 配置和 DSH 注册表只读。
 - 使用次数来自成功的 `skill` 工具加载和 `/技能名` 手动调用，跨会话累计。
